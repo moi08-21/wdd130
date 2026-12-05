@@ -2,46 +2,75 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moises Garzon Bolivar | WDD 130</title>
-    <meta name="description" content="WDD 130 course home page for Moises Garzon Bolivar, Web Fundamentals.">
-    <meta name="author" content="Moises Garzon Bolivar">
-    <link rel="stylesheet" href="styles/styles.css">
+    <​meta charset="UTF-8">
+        <​meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Home | Whitewater Rafting Adventures</title>
+            <​meta name="description" content="Experience thrilling whitewater rafting adventures in Moab, Utah. Explore guided river trips for all skill levels, sign up for river updates, and book your adventure.">
+                <​meta name="author" content="Moises Garzon Bolivar">
+                    <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
     <header>
+        <img src="images/logo.png" alt="Whitewater Rafting Adventures Logo">
         <nav>
-            <a href="#">Home</a>
-            <a href="wwr/">Rafting Website</a>
-            <a href="https://www.linkedin.com/in/moises-garzon-bolivar/" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://www.facebook.com/share/1TSu3ofmWm/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
         </nav>
     </header>
 
-    <div class="grid"></div>
     <main>
-        <h1>Moises Garzon Bolivar | WDD 130</h1>
-        <img src="images/profile.jpg" alt="Moises Garzon Profile Picture">
-        <p>Hi My names is Moises, I am from Bogota, Colombia I enjoy too much videogames spend time with my wife and our pets something that also I like is to watch movies I think that if I count the number of movies we have watch together would be a lot anyways this is me nice to meet you!</p>
+        <section class="home-hero">
+            <img src="images/hero-home.jpg" alt="Rafting crew paddling through whitewater rapids in Moab">
+            <div class="hero-overlay">
+                <h1>Conquer the Rapids. Discover Moab.</h1>
+                <p>Guided whitewater expeditions built for families, first-timers, and seasoned thrill-seekers.</p>
+                <a href="trips.html" class="cta-btn">Explore Our Trips</a>
+            </div>
+        </section>
 
-        <ul class="box">
-            <li><a href="https://www.churchofjesuschrist.org/temples/details/bogota-colombia-temple" target="_blank" rel="noopener">Bogotá Colombia Temple</a></li>
-            <li><a href="https://www.churchofjesuschrist.org/temples/details/philadelphia-pennsylvania-temple" target="_blank" rel="noopener">Philadelphia Pennsylvania Temple</a></li>
-            <li><a href="https://www.churchofjesuschrist.org/temples/details/paris-france-temple" target="_blank" rel="noopener">Paris France Temple</a></li>
-        </ul>
+        <section class="home-grid">
+            <article class="home-card">
+                <img src="images/rafting-purpose.jpg" alt="Certified river guide leading rafters down the Colorado River">
+                <h2>Our Purpose &amp; Safety First</h2>
+                <p>At Whitewater Rafting Adventures, we connect people with the raw beauty of Utah's red rock canyons. Every expedition is led by certified river guides with top-tier gear so you can focus on the thrill of the river.</p>
+            </article>
+
+            <article class="home-card">
+                <img src="images/rafting-offerings.jpg" alt="Group enjoying a scenic multi-day canyon rafting trip">
+                <h2>Trips for Every Adventurer</h2>
+                <p>Whether you want a relaxing half-day scenic float with kids or an adrenaline-packed multi-day Class IV canyon run, our customizable river packages deliver unforgettable outdoor experiences.</p>
+            </article>
+
+            <aside class="newsletter-card">
+                <h2>Get River Updates</h2>
+                <p>Subscribe to our monthly newsletter for seasonal river conditions, rafting tips, and early-bird trip discounts.</p>
+                <form class="newsletter-form">
+                    <div class="newsletter-field">
+                        <label for="sub-name">Full Name:</label>
+                        <input type="text" id="sub-name" name="sub-name" required>
+                    </div>
+
+                    <div class="newsletter-field">
+                        <label for="sub-email">Email Address:</label>
+                        <input type="email" id="sub-email" name="sub-email" required>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Join Our Newsletter</button>
+                </form>
+            </aside>
+        </section>
     </main>
 
-    <aside class="box">
-        <h2>Colombia</h2>
-        <img src="images/colombia.jpg" alt="Beautiful landscape of Colombia">
-        <p>Colombia is a vibrant country in South America, known for its rich coffee, diverse landscapes ranging from the Andes mountains to the Caribbean coast, and the welcoming warmth of its people.</p>
-    </aside>
-    </div>
-
     <footer>
-        <p>©️2026 🚗Moises Garzon Colombia</p>
+        <p>&copy; 2026 Whitewater Rafting Adventures | Moises Garzon Bolivar</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com"><img src="images/facebook.svg" alt="Facebook"></a>
+            <a href="https://twitter.com"><img src="images/twitter.svg" alt="Twitter"></a>
+            <a href="https://instagram.com"><img src="images/instagram.svg" alt="Instagram"></a>
+        </nav>
     </footer>
 </body>
 
