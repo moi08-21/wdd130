@@ -222,3 +222,26 @@
 .trips-table tbody tr:nth-child(even) {
     background-color: hashtag#f4f6f8;
 }
+
+/* Footer & Social Icons */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: hashtag#0b2545;
+    color: hashtag#ffffff;
+    padding: 1rem 1.5rem;
+    margin-top: 2rem;
+}
+
+.socialmedia {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.socialmedia img {
+    width: 32px;
+    height: 32px;
+    display: block;
+}
